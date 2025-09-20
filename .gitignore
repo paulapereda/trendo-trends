@@ -54,3 +54,5 @@ rsconnect/
 # Images
 images-raw/
 
+# Debugging
+outputs/debug/
