@@ -56,3 +56,6 @@ images-raw/
 
 # Debugging
 outputs/debug/
+
+# Logs
+*.csv
